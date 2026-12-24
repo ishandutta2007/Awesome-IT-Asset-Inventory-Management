@@ -71,66 +71,66 @@ The global **IT Asset Management (ITAM)** market is estimated at **$2.1B–$5.0B
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform for automating employee onboarding/offboarding hardware tickets between HRIS, Snipe-IT, MDM, and Slack.
 
-- **[Odoo Community Maintenance & Fleet (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Maintenance & Fleet (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source business suite offering equipment/asset tracking, employee custodian assignments, preventive maintenance calendars, and inventory barcodes.
 
-- **[ERPNext Asset Management (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext Asset Management (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 open-source ERP featuring fixed-asset lifecycle tracking, automated accounting depreciation schedules, maintenance logs, custodian assignments, and barcode scanning.
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Apache-2.0 / GPL-2.0 SQL-powered endpoint instrumentation framework exposing hardware specs, USB/peripheral devices, installed packages, and certificates across macOS, Windows, and Linux.
 
-- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Apache-2.0 leading open-source Infrastructure Resource Modeling (IRM), DCIM, and IPAM source of truth for tracking racks, servers, switches, cables, and virtual machines.
 
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   AGPL-3.0 industry-standard open-source IT Asset Management (ITAM) system built on Laravel tracking hardware assets, software licenses, accessories, consumables, QR labels, and employee check-in/out EULAs.
 
-- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   MIT-licensed Python/Django open-source inventory and stock management system featuring barcode scanning, multi-location warehousing, supplier tracking, and mobile apps.
 
-- **[Homebox (`sysadminsmedia/homebox`)](https://github.com/sysadminsmedia/homebox)** [![GitHub stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
+- **[Homebox (`sysadminsmedia/homebox`)](https://github.com/sysadminsmedia/homebox)** [![GitHub_Stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
   AGPL-3.0 ultra-fast, lightweight Go and Vue inventory and asset organization system supporting QR code label generation, locations, warranties, and attachments.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   MIT-licensed open-source device management and osquery telemetry platform providing real-time hardware serials, installed software inventory, disk encryption status, and CVE tracking across fleets.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   GPL-2.0 comprehensive open-source ITAM, CMDB, and ITSM platform featuring native network/agent hardware & software discovery, financial depreciation, contracts, and helpdesk integration.
 
-- **[Shelf (`Shelf-nu/shelf.nu`)](https://github.com/Shelf-nu/shelf.nu)** [![GitHub stars](https://img.shields.io/github/stars/Shelf-nu/shelf.nu?style=social&color=white)](https://github.com/Shelf-nu/shelf.nu/stargazers)  
+- **[Shelf (`Shelf-nu/shelf.nu`)](https://github.com/Shelf-nu/shelf.nu)** [![GitHub_Stars](https://img.shields.io/github/stars/Shelf-nu/shelf.nu?style=social&color=white)](https://github.com/Shelf-nu/shelf.nu/stargazers)  
   AGPL-3.0 modern open-source asset tracking and QR-code inventory infrastructure built with Remix, Supabase, and PostgreSQL for teams managing physical equipment.
 
-- **[Ralph (`allegro/ralph`)](https://github.com/allegro/ralph)** [![GitHub stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
+- **[Ralph (`allegro/ralph`)](https://github.com/allegro/ralph)** [![GitHub_Stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
   Apache-2.0 full-featured asset management, DCIM, and CMDB system created at Allegro tracking both corporate back-office laptops/phones and datacenter server hardware.
 
-- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com/Part-DB/Part-DB-server)** [![GitHub stars](https://img.shields.io/github/stars/Part-DB/Part-DB-server?style=social&color=white)](https://github.com/Part-DB/Part-DB-server/stargazers)  
+- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com/Part-DB/Part-DB-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Part-DB/Part-DB-server?style=social&color=white)](https://github.com/Part-DB/Part-DB-server/stargazers)  
   AGPL-3.0 electronic component, spare parts, and IT hardware accessory inventory management with barcode labels.
 
-- **[Nautobot (`nautobot/nautobot`)](https://github.com/nautobot/nautobot)** [![GitHub stars](https://img.shields.io/github/stars/nautobot/nautobot?style=social&color=white)](https://github.com/nautobot/nautobot/stargazers)  
+- **[Nautobot (`nautobot/nautobot`)](https://github.com/nautobot/nautobot)** [![GitHub_Stars](https://img.shields.io/github/stars/nautobot/nautobot?style=social&color=white)](https://github.com/nautobot/nautobot/stargazers)  
   Apache-2.0 extensible network source-of-truth and CMDB platform built on Django with GraphQL APIs, Git data-source sync, and automated inventory validation.
 
-- **[Horilla HR Asset Module (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR Asset Module (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 self-hosted Django HRMS including an integrated IT asset allocation module for assigning, tracking, and reclaiming laptops and equipment during employee onboarding/offboarding.
 
-- **[iTop - IT Operational Portal (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
+- **[iTop - IT Operational Portal (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub_Stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
   AGPL-3.0 open-source ITIL-compliant CMDB and IT asset management platform modeling complex relationships across hardware, software, contacts, contracts, and service incidents.
 
-- **[RackTables (`RackTables/racktables`)](https://github.com/RackTables/racktables)** [![GitHub stars](https://img.shields.io/github/stars/RackTables/racktables?style=social&color=white)](https://github.com/RackTables/racktables/stargazers)  
+- **[RackTables (`RackTables/racktables`)](https://github.com/RackTables/racktables)** [![GitHub_Stars](https://img.shields.io/github/stars/RackTables/racktables?style=social&color=white)](https://github.com/RackTables/racktables/stargazers)  
   GPL-2.0 established datacenter and server room asset management system documenting hardware assets, rack space, IP allocations, and network port connections.
 
-- **[GLPI Agent (`glpi-project/glpi-agent`)](https://github.com/glpi-project/glpi-agent)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi-agent?style=social&color=white)](https://github.com/glpi-project/glpi-agent/stargazers)  
+- **[GLPI Agent (`glpi-project/glpi-agent`)](https://github.com/glpi-project/glpi-agent)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi-agent?style=social&color=white)](https://github.com/glpi-project/glpi-agent/stargazers)  
   GPL-2.0 cross-platform Perl/C++ hardware, software, network SNMP, and virtualization discovery agent feeding directly into GLPI CMDB.
 
-- **[OCS Inventory NG (`OCSInventory-NG/OCSInventory-Server`)](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers)  
+- **[OCS Inventory NG (`OCSInventory-NG/OCSInventory-Server`)](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers)  
   GPL-2.0 automated hardware and software inventory discovery solution deploying lightweight agents across Windows, Linux, macOS, and Android to collect serial numbers, specs, and installed apps.
 
-- **[FusionInventory Agent (`fusioninventory/fusioninventory-agent`)](https://github.com/fusioninventory/fusioninventory-agent)** [![GitHub stars](https://img.shields.io/github/stars/fusioninventory/fusioninventory-agent?style=social&color=white)](https://github.com/fusioninventory/fusioninventory-agent/stargazers)  
+- **[FusionInventory Agent (`fusioninventory/fusioninventory-agent`)](https://github.com/fusioninventory/fusioninventory-agent)** [![GitHub_Stars](https://img.shields.io/github/stars/fusioninventory/fusioninventory-agent?style=social&color=white)](https://github.com/fusioninventory/fusioninventory-agent/stargazers)  
   GPL-2.0 open-source hardware/software inventory and network discovery agent for GLPI and compatible CMDBs.
 
 ## ⭐ Star History
@@ -143,3 +143,12 @@ Thank you for exploring **Awesome-IT-Asset-Inventory-Management**! If you found 
 - 🍴 **Forking** and contributing new tools or updates
 - 📢 **Sharing** it with your team or community
 - ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Asset-Inventory-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Asset-Inventory-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Asset-Inventory-Management_growth.svg">
+  </picture>
+</a>
